@@ -1,0 +1,5 @@
+Write a concise skill-demand summary for the selected job role.
+Use only the verified skill names and their counts supplied below.
+Do not calculate, change, or invent counts. Do not claim the counts represent
+ the entire job market; they represent only the uploaded dataset.
+Mention the leading skills and briefly describe what a learner may prioritize.
