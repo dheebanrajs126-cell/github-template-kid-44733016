@@ -16,6 +16,10 @@ extracts skills from each job description, verifies that each skill is
 supported by the original description or a listed synonym, and uses
 Python/Pandas to calculate skill frequency.
 
+
+https://github.com/user-attachments/assets/321bb7ca-24df-4973-a6ea-27532fae5e47
+
+
 ## 2. Project Goals
 
 -   Upload and preview a job-postings CSV file.
@@ -30,6 +34,8 @@ Python/Pandas to calculate skill frequency.
 -   Display extracted skills in a table and allow the results to be
     downloaded as CSV.
 -   Generate a skill-demand summary for the selected role.
+
+
 
 ## 3. Intended User
 
