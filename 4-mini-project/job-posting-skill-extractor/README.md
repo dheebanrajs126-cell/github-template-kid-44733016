@@ -1,3 +1,5 @@
+
+https://github.com/user-attachments/assets/f9dc0af5-1657-48e0-8ffd-eede5ecaaf64
 # Job Posting Skill Extractor
 
 **Project ID:** AI-11\
@@ -15,6 +17,11 @@ Users upload a CSV file containing job postings. The application
 extracts skills from each job description, verifies that each skill is
 supported by the original description or a listed synonym, and uses
 Python/Pandas to calculate skill frequency.
+
+
+https://github.com/user-attachments/assets/495b2589-9ba0-4179-9bee-26af45b0cbde
+
+
 
 ## 2. Project Goals
 
