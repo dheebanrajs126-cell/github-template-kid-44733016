@@ -18,11 +18,6 @@ extracts skills from each job description, verifies that each skill is
 supported by the original description or a listed synonym, and uses
 Python/Pandas to calculate skill frequency.
 
-
-https://github.com/user-attachments/assets/495b2589-9ba0-4179-9bee-26af45b0cbde
-
-
-
 ## 2. Project Goals
 
 -   Upload and preview a job-postings CSV file.
