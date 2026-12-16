@@ -5,7 +5,7 @@ Welcome to my personal GitHub AI Portfolio! This repository showcases my learnin
 ## Student Information
 
 - **Name:** Dheeban Raj S
-- **Course:** B.E. Computer Science and Engineering
+- **Course:** BJDS
 - **Programme:** T.I.M.E. Generative AI Module
 - **Project ID:** AI-11
 - **Project Name:** Job Skill Extractor
